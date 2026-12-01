@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-11-27T22:32:10.681746+00:00",
+  "generated_at": "2026-12-01T04:29:50.391118+00:00",
   "data_as_of": null,
   "data_freshness": "Data timestamp not supplied — verify freshness",
   "timezone": "America/Los_Angeles",
@@ -36,24 +36,24 @@
     "SEC filings yielded no usable fundamentals for 6 symbols: SPOT, IHG, DLO, NU, STNE, PAGS",
     "Hard gates left unevaluated because the provider publishes no data for them: tight_spread. Those requirements are unproven for every symbol listed below.",
     "Only 0 symbols passed every hard gate; watchlist was not padded.",
-    "The high-volatility list (6 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist."
+    "The high-volatility list (21 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist."
   ],
   "provider": "yahoo",
   "symbols_scanned": 245,
   "symbols_qualified": 0,
   "rejection_counts": {
-    "atr": 39,
+    "atr": 37,
     "average_volume": 17,
-    "beta": 22,
-    "catalyst": 12,
-    "clean_trend": 146,
-    "clear_levels": 2,
+    "beta": 20,
+    "catalyst": 24,
+    "clean_trend": 174,
+    "clear_levels": 1,
     "debt_to_equity": 20,
-    "momentum": 209,
+    "momentum": 208,
     "price": 3,
     "revenue_growth": 99,
-    "rvol": 229,
-    "volume_confirmation": 76
+    "rvol": 224,
+    "volume_confirmation": 139
   },
   "disclaimer": "Research only — not investment advice. Verify all prices, catalysts, liquidity, and risk parameters with a live broker feed before trading."
 }
