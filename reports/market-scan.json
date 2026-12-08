@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-04T21:51:01.254371+00:00",
-  "data_as_of": "2026-12-04T16:16:48-05:00",
-  "data_freshness": "Market data as of 2026-12-04T16:16:48-05:00",
+  "generated_at": "2026-12-08T03:23:29.372399+00:00",
+  "data_as_of": "2026-12-07T19:54:16-05:00",
+  "data_freshness": "Market data as of 2026-12-07T19:54:16-05:00",
   "timezone": "America/Los_Angeles",
   "filters": {
     "price": "$1–$1000",
@@ -28,35 +28,34 @@
   "candidates": [
     {
       "rank": 1,
-      "symbol": "BIIB",
+      "symbol": "S",
       "company": "",
-      "price": 301.8,
-      "volume": 1327385,
-      "current_volume": 1721823,
-      "rvol": 1.625,
-      "atr_percent": 3.625,
-      "beta": 0.426,
+      "price": 31.9471,
+      "volume": 12961420,
+      "current_volume": 28922601,
+      "rvol": 2.538,
+      "atr_percent": 5.642,
+      "beta": 1.26,
       "spread_percent": null,
-      "gap_percent": -2.092,
-      "momentum_percent": 37.3,
-      "volume_spike": 5.29,
-      "volume_confirmation": 1.61,
-      "rsi": 76.9,
-      "pe_ratio": 51.68,
+      "gap_percent": 0.179,
+      "momentum_percent": 60.41,
+      "volume_spike": 3.69,
+      "volume_confirmation": 2.32,
+      "rsi": 75.9,
+      "pe_ratio": null,
       "trend": "uptrend",
-      "levels": "support: 240.0; resistance: 269.98",
+      "levels": "support: 20.53; resistance: 27.66",
       "catalysts": [
-        "Should I Buy Biogen Stock At Its Past-Year High?",
-        "Stoke Therapeutics and Biogen Present Long-Term Clinical Data that Support the Disease-Modifying Potential of Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting",
-        "Stoke Therapeutics and Biogen Present Long-Term Clinical Data that Support the Disease-Modifying Potential of Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting",
-        "Premarket gap -2.09%"
+        "Cybersecurity Stocks Have Their Own Vulnerabilities",
+        "Cybersecurity Stocks Have Their Own Vulnerabilities",
+        "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS"
       ],
-      "thesis": "Clean uptrend; watch hold above $240.00 with RVOL 1.62 and -2.09% gap.",
-      "stop": "290.86",
-      "target": "323.68",
-      "risk": "$10.94/share; 9 shares at $100 max planned risk",
+      "thesis": "Clean uptrend; watch hold above $20.53 with RVOL 2.54 and +0.18% gap.",
+      "stop": "30.14",
+      "target": "35.55",
+      "risk": "$1.80/share; 55 shares at $100 max planned risk",
       "rvol_method": "regular-session volume through 16:00 ET / prior-session mean (Yahoo)",
-      "score": 47.72,
+      "score": 44.34,
       "passed_filters": {
         "price": true,
         "average_volume": true,
@@ -68,45 +67,38 @@
         "clean_trend": true,
         "clear_levels": true,
         "catalyst": true,
-        "revenue_growth": true,
-        "debt_to_equity": true
+        "revenue_growth": true
       },
       "catalyst_details": [
         {
           "kind": "news",
-          "description": "Should I Buy Biogen Stock At Its Past-Year High?",
-          "timestamp": "2026-12-04T19:28:59+00:00",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-biogen-stock-past-high-192859778.html"
+          "description": "Cybersecurity Stocks Have Their Own Vulnerabilities",
+          "timestamp": "2026-12-07T10:30:00+00:00",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-own-vulnerabilities-103000001.html"
         },
         {
           "kind": "news",
-          "description": "Stoke Therapeutics and Biogen Present Long-Term Clinical Data that Support the Disease-Modifying Potential of Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting",
-          "timestamp": "2026-12-04T16:00:00+00:00",
-          "url": "https://finance.yahoo.com/healthcare/articles/stoke-therapeutics-biogen-present-long-160000278.html"
+          "description": "Cybersecurity Stocks Have Their Own Vulnerabilities",
+          "timestamp": "2026-12-07T10:30:00+00:00",
+          "url": "https://finance.yahoo.com/m/c56e36de-e998-3afc-830e-1dad35a33162/cybersecurity-stocks-have.html"
         },
         {
           "kind": "news",
-          "description": "Stoke Therapeutics and Biogen Present Long-Term Clinical Data that Support the Disease-Modifying Potential of Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting",
-          "timestamp": "2026-12-04T16:00:00+00:00",
-          "url": "https://finance.yahoo.com/healthcare/articles/stoke-therapeutics-biogen-present-long-160000971.html"
-        },
-        {
-          "kind": "gap",
-          "description": "Premarket gap -2.09%",
-          "timestamp": null,
-          "url": null
+          "description": "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS",
+          "timestamp": "2026-12-07T08:09:14+00:00",
+          "url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-brings-prompt-security-guardrails-080914439.html"
         }
       ],
-      "fundamental_score": 27.08,
-      "revenue_growth_pct": 10.63,
-      "revenue_ttm": 10552600000,
-      "net_margin_pct": 8.18,
-      "eps_growth_pct": -104.42,
-      "debt_to_equity": 0.385,
-      "return_on_equity_pct": 4.56,
-      "fiscal_period_end": "2026-09-30",
-      "profitable": true,
-      "fundamentals_coverage": 1
+      "fundamental_score": 26.92,
+      "revenue_growth_pct": 21.54,
+      "revenue_ttm": 1142227000,
+      "net_margin_pct": -23.69,
+      "eps_growth_pct": null,
+      "debt_to_equity": null,
+      "return_on_equity_pct": -22.83,
+      "fiscal_period_end": "2026-10-31",
+      "profitable": false,
+      "fundamentals_coverage": 0.75
     }
   ],
   "errors": [],
@@ -115,7 +107,7 @@
     "Yahoo Finance data is unofficial, may be delayed or adjusted without notice, and is rate-limited. Verify every price, level, and catalyst in a broker feed before trading.",
     "Yahoo request failed for 5 symbols: DFS, MRO, PLYA, SQ, X",
     "Yahoo returned complete price history for 235 of 245 requested symbols.",
-    "Stale Yahoo timestamps (>30 minutes) for 107 symbols; verify market session/holiday status before acting.",
+    "Stale Yahoo timestamps (>30 minutes) for 235 symbols; verify market session/holiday status before acting.",
     "SEC filings yielded no usable fundamentals for 6 symbols: SPOT, IHG, DLO, NU, STNE, PAGS",
     "Hard gates left unevaluated because the provider publishes no data for them: tight_spread. Those requirements are unproven for every symbol listed below.",
     "The high-volatility list (25 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist."
@@ -124,18 +116,18 @@
   "symbols_scanned": 245,
   "symbols_qualified": 1,
   "rejection_counts": {
-    "atr": 41,
-    "average_volume": 18,
-    "beta": 23,
-    "catalyst": 10,
-    "clean_trend": 186,
-    "clear_levels": 7,
+    "atr": 40,
+    "average_volume": 20,
+    "beta": 24,
+    "catalyst": 16,
+    "clean_trend": 181,
+    "clear_levels": 8,
     "debt_to_equity": 21,
-    "momentum": 199,
+    "momentum": 193,
     "price": 4,
     "revenue_growth": 99,
-    "rvol": 180,
-    "volume_confirmation": 202
+    "rvol": 218,
+    "volume_confirmation": 147
   },
   "disclaimer": "Research only — not investment advice. Verify all prices, catalysts, liquidity, and risk parameters with a live broker feed before trading."
 }
