@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-08T03:23:29.372399+00:00",
-  "data_as_of": "2026-12-07T19:54:16-05:00",
-  "data_freshness": "Market data as of 2026-12-07T19:54:16-05:00",
+  "generated_at": "2026-12-09T00:34:51.478326+00:00",
+  "data_as_of": "2026-12-08T19:30:06-05:00",
+  "data_freshness": "Market data as of 2026-12-08T19:30:06-05:00",
   "timezone": "America/Los_Angeles",
   "filters": {
     "price": "$1–$1000",
@@ -30,32 +30,33 @@
       "rank": 1,
       "symbol": "S",
       "company": "",
-      "price": 31.9471,
-      "volume": 12961420,
-      "current_volume": 28922601,
-      "rvol": 2.538,
-      "atr_percent": 5.642,
-      "beta": 1.26,
+      "price": 33.56,
+      "volume": 14147850,
+      "current_volume": 63831692,
+      "rvol": 5.094,
+      "atr_percent": 5.546,
+      "beta": 1.271,
       "spread_percent": null,
-      "gap_percent": 0.179,
-      "momentum_percent": 60.41,
-      "volume_spike": 3.69,
-      "volume_confirmation": 2.32,
-      "rsi": 75.9,
+      "gap_percent": 4.159,
+      "momentum_percent": 65.83,
+      "volume_spike": 2.51,
+      "volume_confirmation": 2.52,
+      "rsi": 76.5,
       "pe_ratio": null,
       "trend": "uptrend",
-      "levels": "support: 20.53; resistance: 27.66",
+      "levels": "support: 20.53; resistance: 32.3",
       "catalysts": [
-        "Cybersecurity Stocks Have Their Own Vulnerabilities",
-        "Cybersecurity Stocks Have Their Own Vulnerabilities",
-        "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS"
+        "SentinelOne Appoints Brian Besanceney to Board of Directors",
+        "Spot Discount Potential In This Surging Cybersecurity Stock With A Put Trade",
+        "Will SentinelOne Stock Ever Get Back To Its Old High?",
+        "Premarket gap +4.16%"
       ],
-      "thesis": "Clean uptrend; watch hold above $20.53 with RVOL 2.54 and +0.18% gap.",
-      "stop": "30.14",
-      "target": "35.55",
-      "risk": "$1.80/share; 55 shares at $100 max planned risk",
+      "thesis": "Clean uptrend; watch hold above $20.53 with RVOL 5.09 and +4.16% gap.",
+      "stop": "31.7",
+      "target": "37.28",
+      "risk": "$1.86/share; 53 shares at $100 max planned risk",
       "rvol_method": "regular-session volume through 16:00 ET / prior-session mean (Yahoo)",
-      "score": 44.34,
+      "score": 49.48,
       "passed_filters": {
         "price": true,
         "average_volume": true,
@@ -72,21 +73,27 @@
       "catalyst_details": [
         {
           "kind": "news",
-          "description": "Cybersecurity Stocks Have Their Own Vulnerabilities",
-          "timestamp": "2026-12-07T10:30:00+00:00",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-own-vulnerabilities-103000001.html"
+          "description": "SentinelOne Appoints Brian Besanceney to Board of Directors",
+          "timestamp": "2026-12-08T21:05:00+00:00",
+          "url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-appoints-brian-besanceney-board-210500486.html"
         },
         {
           "kind": "news",
-          "description": "Cybersecurity Stocks Have Their Own Vulnerabilities",
-          "timestamp": "2026-12-07T10:30:00+00:00",
-          "url": "https://finance.yahoo.com/m/c56e36de-e998-3afc-830e-1dad35a33162/cybersecurity-stocks-have.html"
+          "description": "Spot Discount Potential In This Surging Cybersecurity Stock With A Put Trade",
+          "timestamp": "2026-12-08T19:51:00+00:00",
+          "url": "https://finance.yahoo.com/m/23779aec-fc2d-3cdd-8464-79777818d43d/spot-discount-potential-in.html"
         },
         {
           "kind": "news",
-          "description": "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS",
-          "timestamp": "2026-12-07T08:09:14+00:00",
-          "url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-brings-prompt-security-guardrails-080914439.html"
+          "description": "Will SentinelOne Stock Ever Get Back To Its Old High?",
+          "timestamp": "2026-12-08T16:28:47+00:00",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-stock-ever-back-old-162847437.html"
+        },
+        {
+          "kind": "gap",
+          "description": "Premarket gap +4.16%",
+          "timestamp": null,
+          "url": null
         }
       ],
       "fundamental_score": 26.92,
@@ -107,7 +114,7 @@
     "Yahoo Finance data is unofficial, may be delayed or adjusted without notice, and is rate-limited. Verify every price, level, and catalyst in a broker feed before trading.",
     "Yahoo request failed for 5 symbols: DFS, MRO, PLYA, SQ, X",
     "Yahoo returned complete price history for 235 of 245 requested symbols.",
-    "Stale Yahoo timestamps (>30 minutes) for 235 symbols; verify market session/holiday status before acting.",
+    "Stale Yahoo timestamps (>30 minutes) for 138 symbols; verify market session/holiday status before acting.",
     "SEC filings yielded no usable fundamentals for 6 symbols: SPOT, IHG, DLO, NU, STNE, PAGS",
     "Hard gates left unevaluated because the provider publishes no data for them: tight_spread. Those requirements are unproven for every symbol listed below.",
     "The high-volatility list (25 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist."
@@ -116,18 +123,18 @@
   "symbols_scanned": 245,
   "symbols_qualified": 1,
   "rejection_counts": {
-    "atr": 40,
+    "atr": 38,
     "average_volume": 20,
     "beta": 24,
-    "catalyst": 16,
-    "clean_trend": 181,
-    "clear_levels": 8,
+    "catalyst": 14,
+    "clean_trend": 170,
+    "clear_levels": 14,
     "debt_to_equity": 21,
-    "momentum": 193,
+    "momentum": 190,
     "price": 4,
     "revenue_growth": 99,
-    "rvol": 218,
-    "volume_confirmation": 147
+    "rvol": 159,
+    "volume_confirmation": 175
   },
   "disclaimer": "Research only — not investment advice. Verify all prices, catalysts, liquidity, and risk parameters with a live broker feed before trading."
 }

@@ -2,8 +2,8 @@
 
 > **Research only — not investment advice. Verify all prices, catalysts, liquidity, and risk parameters with a live broker feed before trading.**
 
-Generated: `2026-12-08T03:23:29.372399+00:00`  
-Freshness: Market data as of 2026-12-07T19:54:16-05:00  
+Generated: `2026-12-09T00:34:51.478326+00:00`  
+Freshness: Market data as of 2026-12-08T19:30:06-05:00  
 Schedule timezone: `America/Los_Angeles`  
 Watchlist: **1 / 200 max**
 
@@ -30,16 +30,16 @@ Watchlist: **1 / 200 max**
 
 | # | Symbol | Price | Volume | RVOL | ATR | Beta | Spread | Gap | Trend | Levels | Catalysts |
 |---:|:---|---:|---:|---:|---:|---:|---:|---:|:---|:---|:---|
-| 1 | **S** | $31.95 | 12,961,420 | 2.54× | 5.64% | 1.26 | — | 0.18% | uptrend | support: 20.53; resistance: 27.66 | Cybersecurity Stocks Have Their Own Vulnerabilities; Cybersecurity Stocks Have Their Own Vulnerabilities; SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS |
+| 1 | **S** | $33.56 | 14,147,850 | 5.09× | 5.55% | 1.27 | — | 4.16% | uptrend | support: 20.53; resistance: 32.3 | SentinelOne Appoints Brian Besanceney to Board of Directors; Spot Discount Potential In This Surging Cybersecurity Stock With A Put Trade; Will SentinelOne Stock Ever Get Back To Its Old High?; Premarket gap +4.16% |
 
 ## Pre-trade checklist
 
 ### 1. S
 
-- **Thesis:** Clean uptrend; watch hold above $20.53 with RVOL 2.54 and +0.18% gap.
-- **Stop:** 30.14
-- **Target:** 35.55
-- **Risk:** $1.80/share; 55 shares at $100 max planned risk
+- **Thesis:** Clean uptrend; watch hold above $20.53 with RVOL 5.09 and +4.16% gap.
+- **Stop:** 31.7
+- **Target:** 37.28
+- **Risk:** $1.86/share; 53 shares at $100 max planned risk
 
 ## Warnings
 
@@ -47,7 +47,7 @@ Watchlist: **1 / 200 max**
 - Yahoo Finance data is unofficial, may be delayed or adjusted without notice, and is rate-limited. Verify every price, level, and catalyst in a broker feed before trading.
 - Yahoo request failed for 5 symbols: DFS, MRO, PLYA, SQ, X
 - Yahoo returned complete price history for 235 of 245 requested symbols.
-- Stale Yahoo timestamps (>30 minutes) for 235 symbols; verify market session/holiday status before acting.
+- Stale Yahoo timestamps (>30 minutes) for 138 symbols; verify market session/holiday status before acting.
 - SEC filings yielded no usable fundamentals for 6 symbols: SPOT, IHG, DLO, NU, STNE, PAGS
 - Hard gates left unevaluated because the provider publishes no data for them: tight_spread. Those requirements are unproven for every symbol listed below.
 - The high-volatility list (25 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist.
