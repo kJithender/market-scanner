@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-09T00:34:51.478326+00:00",
-  "data_as_of": "2026-12-08T19:30:06-05:00",
-  "data_freshness": "Market data as of 2026-12-08T19:30:06-05:00",
+  "generated_at": "2026-12-10T04:56:33.117338+00:00",
+  "data_as_of": "2026-12-09T19:58:24-05:00",
+  "data_freshness": "Market data as of 2026-12-09T19:58:24-05:00",
   "timezone": "America/Los_Angeles",
   "filters": {
     "price": "$1–$1000",
@@ -28,35 +28,35 @@
   "candidates": [
     {
       "rank": 1,
-      "symbol": "S",
+      "symbol": "NET",
       "company": "",
-      "price": 33.56,
-      "volume": 14147850,
-      "current_volume": 63831692,
-      "rvol": 5.094,
-      "atr_percent": 5.546,
-      "beta": 1.271,
+      "price": 350.347,
+      "volume": 4231605,
+      "current_volume": 6457978,
+      "rvol": 1.639,
+      "atr_percent": 7.145,
+      "beta": 2.109,
       "spread_percent": null,
-      "gap_percent": 4.159,
-      "momentum_percent": 65.83,
-      "volume_spike": 2.51,
-      "volume_confirmation": 2.52,
-      "rsi": 76.5,
+      "gap_percent": -6.823,
+      "momentum_percent": 19.68,
+      "volume_spike": 1.13,
+      "volume_confirmation": 1.71,
+      "rsi": 64.3,
       "pe_ratio": null,
       "trend": "uptrend",
-      "levels": "support: 20.53; resistance: 32.3",
+      "levels": "support: 265.74; resistance: 389.0",
       "catalysts": [
-        "SentinelOne Appoints Brian Besanceney to Board of Directors",
-        "Spot Discount Potential In This Surging Cybersecurity Stock With A Put Trade",
-        "Will SentinelOne Stock Ever Get Back To Its Old High?",
-        "Premarket gap +4.16%"
+        "1 Reason Cloudflare Stock Could Outperform in 2027",
+        "Cloudflare Stock Falls After Claims of Service Failures. CFO Says They Have ‘No Merit.’",
+        "Cloudflare Sinks 7% as Crypto Backlash Spreads Breach Rumors: Company Says They Have “Zero Merit”",
+        "Premarket gap -6.82%"
       ],
-      "thesis": "Clean uptrend; watch hold above $20.53 with RVOL 5.09 and +4.16% gap.",
-      "stop": "31.7",
-      "target": "37.28",
-      "risk": "$1.86/share; 53 shares at $100 max planned risk",
+      "thesis": "Clean uptrend; watch hold above $265.74 with RVOL 1.64 and -6.82% gap.",
+      "stop": "325.31",
+      "target": "400.41",
+      "risk": "$25.03/share; 3 shares at $100 max planned risk",
       "rvol_method": "regular-session volume through 16:00 ET / prior-session mean (Yahoo)",
-      "score": 49.48,
+      "score": 49.79,
       "passed_filters": {
         "price": true,
         "average_volume": true,
@@ -73,37 +73,37 @@
       "catalyst_details": [
         {
           "kind": "news",
-          "description": "SentinelOne Appoints Brian Besanceney to Board of Directors",
-          "timestamp": "2026-12-08T21:05:00+00:00",
-          "url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-appoints-brian-besanceney-board-210500486.html"
+          "description": "1 Reason Cloudflare Stock Could Outperform in 2027",
+          "timestamp": "2026-12-10T01:02:02+00:00",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/1-reason-cloudflare-stock-could-010202485.html"
         },
         {
           "kind": "news",
-          "description": "Spot Discount Potential In This Surging Cybersecurity Stock With A Put Trade",
-          "timestamp": "2026-12-08T19:51:00+00:00",
-          "url": "https://finance.yahoo.com/m/23779aec-fc2d-3cdd-8464-79777818d43d/spot-discount-potential-in.html"
+          "description": "Cloudflare Stock Falls After Claims of Service Failures. CFO Says They Have ‘No Merit.’",
+          "timestamp": "2026-12-09T23:43:00+00:00",
+          "url": "https://finance.yahoo.com/m/e3d98b34-3c94-36e9-a37b-7d5864401689/cloudflare-stock-falls-after.html"
         },
         {
           "kind": "news",
-          "description": "Will SentinelOne Stock Ever Get Back To Its Old High?",
-          "timestamp": "2026-12-08T16:28:47+00:00",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-stock-ever-back-old-162847437.html"
+          "description": "Cloudflare Sinks 7% as Crypto Backlash Spreads Breach Rumors: Company Says They Have “Zero Merit”",
+          "timestamp": "2026-12-09T19:36:08+00:00",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-sinks-7-crypto-backlash-193608194.html"
         },
         {
           "kind": "gap",
-          "description": "Premarket gap +4.16%",
+          "description": "Premarket gap -6.82%",
           "timestamp": null,
           "url": null
         }
       ],
-      "fundamental_score": 26.92,
-      "revenue_growth_pct": 21.54,
-      "revenue_ttm": 1142227000,
-      "net_margin_pct": -23.69,
+      "fundamental_score": 49.04,
+      "revenue_growth_pct": 39.23,
+      "revenue_ttm": 2680356000,
+      "net_margin_pct": -8.52,
       "eps_growth_pct": null,
       "debt_to_equity": null,
-      "return_on_equity_pct": -22.83,
-      "fiscal_period_end": "2026-10-31",
+      "return_on_equity_pct": -15.58,
+      "fiscal_period_end": "2026-09-30",
       "profitable": false,
       "fundamentals_coverage": 0.75
     }
@@ -114,27 +114,27 @@
     "Yahoo Finance data is unofficial, may be delayed or adjusted without notice, and is rate-limited. Verify every price, level, and catalyst in a broker feed before trading.",
     "Yahoo request failed for 5 symbols: DFS, MRO, PLYA, SQ, X",
     "Yahoo returned complete price history for 235 of 245 requested symbols.",
-    "Stale Yahoo timestamps (>30 minutes) for 138 symbols; verify market session/holiday status before acting.",
+    "Stale Yahoo timestamps (>30 minutes) for 235 symbols; verify market session/holiday status before acting.",
     "SEC filings yielded no usable fundamentals for 6 symbols: SPOT, IHG, DLO, NU, STNE, PAGS",
     "Hard gates left unevaluated because the provider publishes no data for them: tight_spread. Those requirements are unproven for every symbol listed below.",
-    "The high-volatility list (25 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist."
+    "The high-volatility list (22 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist."
   ],
   "provider": "yahoo",
   "symbols_scanned": 245,
   "symbols_qualified": 1,
   "rejection_counts": {
-    "atr": 38,
+    "atr": 42,
     "average_volume": 20,
     "beta": 24,
-    "catalyst": 14,
-    "clean_trend": 170,
+    "catalyst": 10,
+    "clean_trend": 176,
     "clear_levels": 14,
-    "debt_to_equity": 21,
-    "momentum": 190,
+    "debt_to_equity": 20,
+    "momentum": 191,
     "price": 4,
     "revenue_growth": 99,
-    "rvol": 159,
-    "volume_confirmation": 175
+    "rvol": 205,
+    "volume_confirmation": 174
   },
   "disclaimer": "Research only — not investment advice. Verify all prices, catalysts, liquidity, and risk parameters with a live broker feed before trading."
 }
