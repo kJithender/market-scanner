@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-11T06:59:55.711415+00:00",
-  "data_as_of": "2026-12-10T19:55:05-05:00",
-  "data_freshness": "Market data as of 2026-12-10T19:55:05-05:00",
+  "generated_at": "2026-12-12T06:57:51.546413+00:00",
+  "data_as_of": "2026-12-11T19:59:55-05:00",
+  "data_freshness": "Market data as of 2026-12-11T19:59:55-05:00",
   "timezone": "America/Los_Angeles",
   "filters": {
     "price": "$1–$1000",
@@ -22,119 +22,38 @@
     "profitability": "ranking context only",
     "fundamentals_source": "SEC EDGAR filed company facts; an unfiled metric is left unevaluated"
   },
-  "candidate_count": 2,
+  "candidate_count": 1,
   "target_watchlist_size": "200",
   "status": "ok",
   "candidates": [
     {
       "rank": 1,
-      "symbol": "S",
-      "company": "",
-      "price": 31.18,
-      "volume": 14676610,
-      "current_volume": 0,
-      "rvol": null,
-      "atr_percent": 5.693,
-      "beta": 1.273,
-      "spread_percent": null,
-      "gap_percent": -2.318,
-      "momentum_percent": 61.62,
-      "volume_spike": 0.68,
-      "volume_confirmation": 1.79,
-      "rsi": 69.7,
-      "pe_ratio": null,
-      "trend": "uptrend",
-      "levels": "support: 20.53; resistance: 34.19",
-      "catalysts": [
-        "Verition Urges Varonis Board to Reassess $49.75 Proofpoint Acquisition",
-        "Don't Let the Rally Fool You: SentinelOne Stock Is Still Undervalued",
-        "Microsoft Security Shock Puts Check Point Stock In Focus",
-        "Premarket gap -2.32%"
-      ],
-      "thesis": "Clean uptrend; watch hold above $20.53 with RVOL unverified and -2.32% gap.",
-      "stop": "29.4",
-      "target": "34.73",
-      "risk": "$1.78/share; 56 shares at $100 max planned risk",
-      "rvol_method": "unavailable: Yahoo publishes no extended-hours volume",
-      "score": 29,
-      "passed_filters": {
-        "price": true,
-        "average_volume": true,
-        "atr": true,
-        "beta": true,
-        "momentum": true,
-        "volume_confirmation": true,
-        "clean_trend": true,
-        "clear_levels": true,
-        "catalyst": true,
-        "revenue_growth": true
-      },
-      "catalyst_details": [
-        {
-          "kind": "news",
-          "description": "Verition Urges Varonis Board to Reassess $49.75 Proofpoint Acquisition",
-          "timestamp": "2026-12-10T12:00:00+00:00",
-          "url": "https://finance.yahoo.com/technology/ai/articles/verition-urges-varonis-board-reassess-120000181.html"
-        },
-        {
-          "kind": "news",
-          "description": "Don't Let the Rally Fool You: SentinelOne Stock Is Still Undervalued",
-          "timestamp": "2026-12-10T01:20:02+00:00",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/dont-let-rally-fool-sentinelone-012002391.html"
-        },
-        {
-          "kind": "news",
-          "description": "Microsoft Security Shock Puts Check Point Stock In Focus",
-          "timestamp": "2026-12-09T22:11:00+00:00",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-security-shock-puts-check-221100798.html"
-        },
-        {
-          "kind": "gap",
-          "description": "Premarket gap -2.32%",
-          "timestamp": null,
-          "url": null
-        }
-      ],
-      "fundamental_score": 26.92,
-      "revenue_growth_pct": 21.54,
-      "revenue_ttm": 1142227000,
-      "net_margin_pct": -23.69,
-      "eps_growth_pct": null,
-      "debt_to_equity": null,
-      "return_on_equity_pct": -22.83,
-      "fiscal_period_end": "2026-10-31",
-      "profitable": false,
-      "fundamentals_coverage": 0.75
-    },
-    {
-      "rank": 2,
       "symbol": "RBLX",
       "company": "",
-      "price": 68.25,
-      "volume": 10495760,
+      "price": 71.49,
+      "volume": 10940230,
       "current_volume": 0,
       "rvol": null,
-      "atr_percent": 5.48,
-      "beta": 1.731,
+      "atr_percent": 5.35,
+      "beta": 1.768,
       "spread_percent": null,
-      "gap_percent": -2.024,
-      "momentum_percent": 53.1,
-      "volume_spike": 1.23,
-      "volume_confirmation": 1.96,
-      "rsi": 76,
+      "gap_percent": -0.126,
+      "momentum_percent": 39.56,
+      "volume_spike": 1.34,
+      "volume_confirmation": 1.91,
+      "rsi": 77.7,
       "pe_ratio": null,
       "trend": "uptrend",
-      "levels": "support: 43.43; resistance: 70.12",
+      "levels": "support: 43.43; resistance: 71.84",
       "catalysts": [
-        "Bank of America flips on Roblox stock after GTA 6 test",
-        "What Explains The Move In Roblox Stock?",
-        "The Billionaire Behind the Avis Windfall: Karthik Sarma’s Top 5 Stocks",
-        "Premarket gap -2.02%"
+        "Netflix Stock Downgraded As Viewer Engagement Wanes",
+        "Roblox Shares Rise After Piper Sandler, JPMorgan Upgrades",
+        "Roblox Rises 3% as Piper Sandler and JPMorgan Upgrade on 2027 Bookings Rebound"
       ],
-      "thesis": "Clean uptrend; watch hold above $43.43 with RVOL unverified and -2.02% gap.",
-      "stop": "64.51",
-      "target": "75.73",
-      "risk": "$3.74/share; 26 shares at $100 max planned risk",
+      "thesis": "Clean uptrend; watch hold above $43.43 with RVOL unverified and -0.13% gap.",
+      "stop": "67.67",
+      "target": "79.14",
+      "risk": "$3.82/share; 26 shares at $100 max planned risk",
       "rvol_method": "unavailable: Yahoo publishes no extended-hours volume",
       "score": 28.91,
       "passed_filters": {
@@ -152,27 +71,21 @@
       "catalyst_details": [
         {
           "kind": "news",
-          "description": "Bank of America flips on Roblox stock after GTA 6 test",
-          "timestamp": "2026-12-09T16:17:00+00:00",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-flips-roblox-stock-161700549.html"
+          "description": "Netflix Stock Downgraded As Viewer Engagement Wanes",
+          "timestamp": "2026-12-11T21:21:38+00:00",
+          "url": "https://finance.yahoo.com/m/1713d8ad-7031-3165-aec4-168207a1ccdf/netflix-stock-downgraded-as.html"
         },
         {
           "kind": "news",
-          "description": "What Explains The Move In Roblox Stock?",
-          "timestamp": "2026-12-09T14:31:38+00:00",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/explains-move-roblox-stock-143138038.html"
+          "description": "Roblox Shares Rise After Piper Sandler, JPMorgan Upgrades",
+          "timestamp": "2026-12-11T20:35:25+00:00",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/roblox-shares-rise-piper-sandler-203525472.html"
         },
         {
           "kind": "news",
-          "description": "The Billionaire Behind the Avis Windfall: Karthik Sarma’s Top 5 Stocks",
-          "timestamp": "2026-12-09T12:22:56+00:00",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-behind-avis-windfall-karthik-122256649.html"
-        },
-        {
-          "kind": "gap",
-          "description": "Premarket gap -2.02%",
-          "timestamp": null,
-          "url": null
+          "description": "Roblox Rises 3% as Piper Sandler and JPMorgan Upgrade on 2027 Bookings Rebound",
+          "timestamp": "2026-12-11T19:46:58+00:00",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/roblox-rises-3-piper-sandler-194658282.html"
         }
       ],
       "fundamental_score": 22.74,
@@ -201,19 +114,19 @@
   ],
   "provider": "yahoo",
   "symbols_scanned": 245,
-  "symbols_qualified": 2,
+  "symbols_qualified": 1,
   "rejection_counts": {
-    "atr": 46,
+    "atr": 44,
     "average_volume": 20,
-    "beta": 21,
-    "catalyst": 16,
-    "clean_trend": 157,
-    "clear_levels": 37,
+    "beta": 22,
+    "catalyst": 15,
+    "clean_trend": 160,
+    "clear_levels": 39,
     "debt_to_equity": 20,
-    "momentum": 197,
+    "momentum": 202,
     "price": 4,
     "revenue_growth": 99,
-    "volume_confirmation": 158
+    "volume_confirmation": 166
   },
   "disclaimer": "Research only — not investment advice. Verify all prices, catalysts, liquidity, and risk parameters with a live broker feed before trading."
 }

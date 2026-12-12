@@ -2,10 +2,10 @@
 
 > **Research only — not investment advice. Verify all prices, catalysts, liquidity, and risk parameters with a live broker feed before trading.**
 
-Generated: `2026-12-11T06:59:55.711415+00:00`  
-Freshness: Market data as of 2026-12-10T19:55:05-05:00  
+Generated: `2026-12-12T06:57:51.546413+00:00`  
+Freshness: Market data as of 2026-12-11T19:59:55-05:00  
 Schedule timezone: `America/Los_Angeles`  
-Watchlist: **2 / 200 max**
+Watchlist: **1 / 200 max**
 
 ## Applied filters
 
@@ -30,24 +30,16 @@ Watchlist: **2 / 200 max**
 
 | # | Symbol | Price | Volume | RVOL | ATR | Beta | Spread | Gap | Trend | Levels | Catalysts |
 |---:|:---|---:|---:|---:|---:|---:|---:|---:|:---|:---|:---|
-| 1 | **S** | $31.18 | 14,676,610 | — | 5.69% | 1.27 | — | -2.32% | uptrend | support: 20.53; resistance: 34.19 | Verition Urges Varonis Board to Reassess $49.75 Proofpoint Acquisition; Don't Let the Rally Fool You: SentinelOne Stock Is Still Undervalued; Microsoft Security Shock Puts Check Point Stock In Focus; Premarket gap -2.32% |
-| 2 | **RBLX** | $68.25 | 10,495,760 | — | 5.48% | 1.73 | — | -2.02% | uptrend | support: 43.43; resistance: 70.12 | Bank of America flips on Roblox stock after GTA 6 test; What Explains The Move In Roblox Stock?; The Billionaire Behind the Avis Windfall: Karthik Sarma’s Top 5 Stocks; Premarket gap -2.02% |
+| 1 | **RBLX** | $71.49 | 10,940,230 | — | 5.35% | 1.77 | — | -0.13% | uptrend | support: 43.43; resistance: 71.84 | Netflix Stock Downgraded As Viewer Engagement Wanes; Roblox Shares Rise After Piper Sandler, JPMorgan Upgrades; Roblox Rises 3% as Piper Sandler and JPMorgan Upgrade on 2027 Bookings Rebound |
 
 ## Pre-trade checklist
 
-### 1. S
+### 1. RBLX
 
-- **Thesis:** Clean uptrend; watch hold above $20.53 with RVOL unverified and -2.32% gap.
-- **Stop:** 29.4
-- **Target:** 34.73
-- **Risk:** $1.78/share; 56 shares at $100 max planned risk
-
-### 2. RBLX
-
-- **Thesis:** Clean uptrend; watch hold above $43.43 with RVOL unverified and -2.02% gap.
-- **Stop:** 64.51
-- **Target:** 75.73
-- **Risk:** $3.74/share; 26 shares at $100 max planned risk
+- **Thesis:** Clean uptrend; watch hold above $43.43 with RVOL unverified and -0.13% gap.
+- **Stop:** 67.67
+- **Target:** 79.14
+- **Risk:** $3.82/share; 26 shares at $100 max planned risk
 
 ## Warnings
 
