@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-15T11:13:43.503560+00:00",
-  "data_as_of": "2026-12-15T06:02:54-05:00",
-  "data_freshness": "Market data as of 2026-12-15T06:02:54-05:00",
+  "generated_at": "2026-12-16T06:55:31.853663+00:00",
+  "data_as_of": "2026-12-15T19:58:13-05:00",
+  "data_freshness": "Market data as of 2026-12-15T19:58:13-05:00",
   "timezone": "America/Los_Angeles",
   "filters": {
     "price": "$1–$1000",
@@ -30,14 +30,14 @@
       "rank": 1,
       "symbol": "RBLX",
       "company": "",
-      "price": 70,
-      "volume": 11286355,
+      "price": 71.4,
+      "volume": 11286920,
       "current_volume": 0,
       "rvol": null,
-      "atr_percent": 5.086,
+      "atr_percent": 4.986,
       "beta": 1.775,
       "spread_percent": null,
-      "gap_percent": -0.709,
+      "gap_percent": 1.277,
       "momentum_percent": 40.33,
       "volume_spike": 1.12,
       "volume_confirmation": 1.24,
@@ -46,16 +46,16 @@
       "trend": "uptrend",
       "levels": "support: 43.43; resistance: 74.17",
       "catalysts": [
-        "Take-Two Interactive Slides 7% Days After OpenAI Launched an Astra Model With Native Video. Is AI Coming for Video Game Makers?",
-        "Roblox Engagement Trends Improve as Revenue Questions Persist, Wedbush Says",
-        "Sector Update: Tech Stocks Mixed Pre-Bell Monday"
+        "Why the Market Dipped But Roblox (RBLX) Gained Today",
+        "Take-Two's Game Pipeline Looks Strong: Can It Drive Revenue Growth?",
+        "JPMorgan’s Top Internet SMid Picks for 2027: APP, RBLX, DUOL"
       ],
-      "thesis": "Clean uptrend; watch hold above $43.43 with RVOL unverified and -0.71% gap.",
-      "stop": "66.44",
-      "target": "77.12",
+      "thesis": "Clean uptrend; watch hold above $43.43 with RVOL unverified and +1.28% gap.",
+      "stop": "67.84",
+      "target": "78.52",
       "risk": "$3.56/share; 28 shares at $100 max planned risk",
       "rvol_method": "unavailable: Yahoo publishes no extended-hours volume",
-      "score": 30.8,
+      "score": 31.26,
       "passed_filters": {
         "price": true,
         "average_volume": true,
@@ -71,21 +71,21 @@
       "catalyst_details": [
         {
           "kind": "news",
-          "description": "Take-Two Interactive Slides 7% Days After OpenAI Launched an Astra Model With Native Video. Is AI Coming for Video Game Makers?",
-          "timestamp": "2026-12-14T19:11:57+00:00",
-          "url": "https://finance.yahoo.com/technology/ai/articles/two-interactive-slides-7-days-191157865.html"
+          "description": "Why the Market Dipped But Roblox (RBLX) Gained Today",
+          "timestamp": "2026-12-15T21:50:05+00:00",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-roblox-rblx-215005614.html"
         },
         {
           "kind": "news",
-          "description": "Roblox Engagement Trends Improve as Revenue Questions Persist, Wedbush Says",
-          "timestamp": "2026-12-14T18:39:40+00:00",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/roblox-engagement-trends-improve-revenue-183940351.html"
+          "description": "Take-Two's Game Pipeline Looks Strong: Can It Drive Revenue Growth?",
+          "timestamp": "2026-12-15T15:29:00+00:00",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/twos-game-pipeline-looks-strong-152900585.html"
         },
         {
           "kind": "news",
-          "description": "Sector Update: Tech Stocks Mixed Pre-Bell Monday",
-          "timestamp": "2026-12-14T13:52:55+00:00",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-mixed-pre-135255711.html"
+          "description": "JPMorgan’s Top Internet SMid Picks for 2027: APP, RBLX, DUOL",
+          "timestamp": "2026-12-15T14:58:43+00:00",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-top-internet-smid-picks-145843437.html"
         }
       ],
       "fundamental_score": 22.74,
@@ -107,7 +107,7 @@
     "Yahoo Finance reports zero extended-hours volume, so premarket RVOL was NOT evaluated. This is the scanner's primary premarket filter; it is unproven in this run.",
     "Yahoo request failed for 5 symbols: DFS, MRO, PLYA, SQ, X",
     "Yahoo returned complete price history for 235 of 245 requested symbols.",
-    "Stale Yahoo timestamps (>30 minutes) for 164 symbols; verify market session/holiday status before acting.",
+    "Stale Yahoo timestamps (>30 minutes) for 235 symbols; verify market session/holiday status before acting.",
     "SEC filings yielded no usable fundamentals for 6 symbols: SPOT, IHG, DLO, NU, STNE, PAGS",
     "Hard gates left unevaluated because the provider publishes no data for them: rvol, tight_spread. Those requirements are unproven for every symbol listed below.",
     "The high-volatility list (25 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist."
@@ -116,10 +116,10 @@
   "symbols_scanned": 245,
   "symbols_qualified": 1,
   "rejection_counts": {
-    "atr": 37,
+    "atr": 35,
     "average_volume": 20,
     "beta": 21,
-    "catalyst": 20,
+    "catalyst": 6,
     "clean_trend": 161,
     "clear_levels": 50,
     "debt_to_equity": 20,
