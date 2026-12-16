@@ -2,8 +2,8 @@
 
 > **Research only — not investment advice. Verify all prices, catalysts, liquidity, and risk parameters with a live broker feed before trading.**
 
-Generated: `2026-12-16T06:55:31.853663+00:00`  
-Freshness: Market data as of 2026-12-15T19:58:13-05:00  
+Generated: `2026-12-16T22:05:52.018904+00:00`  
+Freshness: Market data as of 2026-12-16T17:03:30-05:00  
 Schedule timezone: `America/Los_Angeles`  
 Watchlist: **1 / 200 max**
 
@@ -14,7 +14,7 @@ Watchlist: **1 / 200 max**
 - **Spread:** ≤0.3% of quote midpoint — NOT VERIFIED: provider published no data
 - **Atr:** 2–8% (14 sessions)
 - **Beta:** >0 vs SPY (60 sessions)
-- **Rvol:** >1.5, same premarket time-window — NOT VERIFIED: provider published no data
+- **Rvol:** >1.5, same premarket time-window
 - **Technical Structure:** clean MA trend + clear 20-session levels
 - **Catalyst:** news, upcoming earnings, or ≥2% gap (required)
 - **Watchlist Size:** up to 200; never padded
@@ -30,25 +30,24 @@ Watchlist: **1 / 200 max**
 
 | # | Symbol | Price | Volume | RVOL | ATR | Beta | Spread | Gap | Trend | Levels | Catalysts |
 |---:|:---|---:|---:|---:|---:|---:|---:|---:|:---|:---|:---|
-| 1 | **RBLX** | $71.40 | 11,286,920 | — | 4.99% | 1.77 | — | 1.28% | uptrend | support: 43.43; resistance: 74.17 | Why the Market Dipped But Roblox (RBLX) Gained Today; Take-Two's Game Pipeline Looks Strong: Can It Drive Revenue Growth?; JPMorgan’s Top Internet SMid Picks for 2027: APP, RBLX, DUOL |
+| 1 | **AMC** | $3.50 | 22,081,830 | 3.62× | 5.84% | 1.63 | — | -9.56% | uptrend | support: 2.51; resistance: 3.89 | AMC Entertainment Holdings, Inc. (AMC) is Attracting Investor Attention: Here is What You Should Know; AMC Entertainment Holdings (AMC) Tops $100 Million In Advance Ticket Sales Record; Is AMC Entertainment Holdings (AMC) Undervalued After Its 140% Run?; Premarket gap -9.56% |
 
 ## Pre-trade checklist
 
-### 1. RBLX
+### 1. AMC
 
-- **Thesis:** Clean uptrend; watch hold above $43.43 with RVOL unverified and +1.28% gap.
-- **Stop:** 67.84
-- **Target:** 78.52
-- **Risk:** $3.56/share; 28 shares at $100 max planned risk
+- **Thesis:** Clean uptrend; watch hold above $2.51 with RVOL 3.62 and -9.56% gap.
+- **Stop:** 3.3
+- **Target:** 3.91
+- **Risk:** $0.20/share; 489 shares at $100 max planned risk
 
 ## Warnings
 
 - Yahoo Finance publishes no bid/ask quote; the tight-spread gate was NOT evaluated and remains unproven for every symbol listed.
 - Yahoo Finance data is unofficial, may be delayed or adjusted without notice, and is rate-limited. Verify every price, level, and catalyst in a broker feed before trading.
-- Yahoo Finance reports zero extended-hours volume, so premarket RVOL was NOT evaluated. This is the scanner's primary premarket filter; it is unproven in this run.
 - Yahoo request failed for 5 symbols: DFS, MRO, PLYA, SQ, X
 - Yahoo returned complete price history for 235 of 245 requested symbols.
-- Stale Yahoo timestamps (>30 minutes) for 235 symbols; verify market session/holiday status before acting.
+- Stale Yahoo timestamps (>30 minutes) for 90 symbols; verify market session/holiday status before acting.
 - SEC filings yielded no usable fundamentals for 6 symbols: SPOT, IHG, DLO, NU, STNE, PAGS
-- Hard gates left unevaluated because the provider publishes no data for them: rvol, tight_spread. Those requirements are unproven for every symbol listed below.
+- Hard gates left unevaluated because the provider publishes no data for them: tight_spread. Those requirements are unproven for every symbol listed below.
 - The high-volatility list (25 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist.
