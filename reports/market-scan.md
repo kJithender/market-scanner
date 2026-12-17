@@ -2,10 +2,10 @@
 
 > **Research only — not investment advice. Verify all prices, catalysts, liquidity, and risk parameters with a live broker feed before trading.**
 
-Generated: `2026-12-16T22:05:52.018904+00:00`  
-Freshness: Market data as of 2026-12-16T17:03:30-05:00  
+Generated: `2026-12-17T18:52:14.726907+00:00`  
+Freshness: Data timestamp not supplied — verify freshness  
 Schedule timezone: `America/Los_Angeles`  
-Watchlist: **1 / 200 max**
+Watchlist: **0 / 200 max**
 
 ## Applied filters
 
@@ -28,18 +28,7 @@ Watchlist: **1 / 200 max**
 
 ## Ranked watchlist
 
-| # | Symbol | Price | Volume | RVOL | ATR | Beta | Spread | Gap | Trend | Levels | Catalysts |
-|---:|:---|---:|---:|---:|---:|---:|---:|---:|:---|:---|:---|
-| 1 | **AMC** | $3.50 | 22,081,830 | 3.62× | 5.84% | 1.63 | — | -9.56% | uptrend | support: 2.51; resistance: 3.89 | AMC Entertainment Holdings, Inc. (AMC) is Attracting Investor Attention: Here is What You Should Know; AMC Entertainment Holdings (AMC) Tops $100 Million In Advance Ticket Sales Record; Is AMC Entertainment Holdings (AMC) Undervalued After Its 140% Run?; Premarket gap -9.56% |
-
-## Pre-trade checklist
-
-### 1. AMC
-
-- **Thesis:** Clean uptrend; watch hold above $2.51 with RVOL 3.62 and -9.56% gap.
-- **Stop:** 3.3
-- **Target:** 3.91
-- **Risk:** $0.20/share; 489 shares at $100 max planned risk
+No stocks met every filter. No trade is a valid outcome.
 
 ## Warnings
 
@@ -47,7 +36,7 @@ Watchlist: **1 / 200 max**
 - Yahoo Finance data is unofficial, may be delayed or adjusted without notice, and is rate-limited. Verify every price, level, and catalyst in a broker feed before trading.
 - Yahoo request failed for 5 symbols: DFS, MRO, PLYA, SQ, X
 - Yahoo returned complete price history for 235 of 245 requested symbols.
-- Stale Yahoo timestamps (>30 minutes) for 90 symbols; verify market session/holiday status before acting.
 - SEC filings yielded no usable fundamentals for 6 symbols: SPOT, IHG, DLO, NU, STNE, PAGS
 - Hard gates left unevaluated because the provider publishes no data for them: tight_spread. Those requirements are unproven for every symbol listed below.
+- Only 0 symbols passed every hard gate; watchlist was not padded.
 - The high-volatility list (25 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist.
