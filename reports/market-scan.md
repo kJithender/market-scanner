@@ -2,10 +2,10 @@
 
 > **Research only — not investment advice. Verify all prices, catalysts, liquidity, and risk parameters with a live broker feed before trading.**
 
-Generated: `2026-12-18T18:41:05.312210+00:00`  
-Freshness: Market data as of 2026-12-18T13:40:18-05:00  
+Generated: `2026-12-21T21:58:31.755414+00:00`  
+Freshness: Data timestamp not supplied — verify freshness  
 Schedule timezone: `America/Los_Angeles`  
-Watchlist: **1 / 200 max**
+Watchlist: **0 / 200 max**
 
 ## Applied filters
 
@@ -28,18 +28,7 @@ Watchlist: **1 / 200 max**
 
 ## Ranked watchlist
 
-| # | Symbol | Price | Volume | RVOL | ATR | Beta | Spread | Gap | Trend | Levels | Catalysts |
-|---:|:---|---:|---:|---:|---:|---:|---:|---:|:---|:---|:---|
-| 1 | **MRNA** | $246.33 | 10,202,810 | 2.96× | 7.98% | 1.98 | — | 1.77% | uptrend | support: 189.98; resistance: 271.39 | How Phase 2 Bladder Cancer Results At Merck (MRK) Have Changed Its Investment Story; Moderna Stock Closed Up 9.6%. Is It Time to Take Profits?; Former FDA Commissioner Scott Gottlieb Says Merck and Moderna’s Cancer Vaccine Could Be Approved in 2027 |
-
-## Pre-trade checklist
-
-### 1. MRNA
-
-- **Thesis:** Clean uptrend; watch hold above $189.98 with RVOL 2.96 and +1.77% gap.
-- **Stop:** 226.68
-- **Target:** 285.63
-- **Risk:** $19.65/share; 5 shares at $100 max planned risk
+No stocks met every filter. No trade is a valid outcome.
 
 ## Warnings
 
@@ -47,6 +36,8 @@ Watchlist: **1 / 200 max**
 - Yahoo Finance data is unofficial, may be delayed or adjusted without notice, and is rate-limited. Verify every price, level, and catalyst in a broker feed before trading.
 - Yahoo request failed for 5 symbols: DFS, MRO, PLYA, SQ, X
 - Yahoo returned complete price history for 235 of 245 requested symbols.
+- Stale Yahoo timestamps (>30 minutes) for 126 symbols; verify market session/holiday status before acting.
 - SEC filings yielded no usable fundamentals for 6 symbols: SPOT, IHG, DLO, NU, STNE, PAGS
 - Hard gates left unevaluated because the provider publishes no data for them: tight_spread. Those requirements are unproven for every symbol listed below.
+- Only 0 symbols passed every hard gate; watchlist was not padded.
 - The high-volatility list (25 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist.

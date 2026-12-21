@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-18T18:41:05.312210+00:00",
-  "data_as_of": "2026-12-18T13:40:18-05:00",
-  "data_freshness": "Market data as of 2026-12-18T13:40:18-05:00",
+  "generated_at": "2026-12-21T21:58:31.755414+00:00",
+  "data_as_of": null,
+  "data_freshness": "Data timestamp not supplied — verify freshness",
   "timezone": "America/Los_Angeles",
   "filters": {
     "price": "$1–$1000",
@@ -22,111 +22,38 @@
     "profitability": "ranking context only",
     "fundamentals_source": "SEC EDGAR filed company facts; an unfiled metric is left unevaluated"
   },
-  "candidate_count": 1,
+  "candidate_count": 0,
   "target_watchlist_size": "200",
-  "status": "ok",
-  "candidates": [
-    {
-      "rank": 1,
-      "symbol": "MRNA",
-      "company": "",
-      "price": 246.3294,
-      "volume": 10202810,
-      "current_volume": 16219129,
-      "rvol": 2.955,
-      "atr_percent": 7.977,
-      "beta": 1.983,
-      "spread_percent": null,
-      "gap_percent": 1.768,
-      "momentum_percent": 57.13,
-      "volume_spike": 4.37,
-      "volume_confirmation": 2.25,
-      "rsi": 54.3,
-      "pe_ratio": null,
-      "trend": "uptrend",
-      "levels": "support: 189.98; resistance: 271.39",
-      "catalysts": [
-        "How Phase 2 Bladder Cancer Results At Merck (MRK) Have Changed Its Investment Story",
-        "Moderna Stock Closed Up 9.6%. Is It Time to Take Profits?",
-        "Former FDA Commissioner Scott Gottlieb Says Merck and Moderna’s Cancer Vaccine Could Be Approved in 2027"
-      ],
-      "thesis": "Clean uptrend; watch hold above $189.98 with RVOL 2.96 and +1.77% gap.",
-      "stop": "226.68",
-      "target": "285.63",
-      "risk": "$19.65/share; 5 shares at $100 max planned risk",
-      "rvol_method": "regular-session volume through 13:40 ET / prior-session mean (Yahoo)",
-      "score": 51.11,
-      "passed_filters": {
-        "price": true,
-        "average_volume": true,
-        "atr": true,
-        "beta": true,
-        "rvol": true,
-        "momentum": true,
-        "volume_confirmation": true,
-        "clean_trend": true,
-        "clear_levels": true,
-        "catalyst": true,
-        "revenue_growth": true
-      },
-      "catalyst_details": [
-        {
-          "kind": "news",
-          "description": "How Phase 2 Bladder Cancer Results At Merck (MRK) Have Changed Its Investment Story",
-          "timestamp": "2026-12-18T18:09:08+00:00",
-          "url": "https://finance.yahoo.com/healthcare/articles/phase-2-bladder-cancer-results-180908291.html"
-        },
-        {
-          "kind": "news",
-          "description": "Moderna Stock Closed Up 9.6%. Is It Time to Take Profits?",
-          "timestamp": "2026-12-18T17:28:21+00:00",
-          "url": "https://finance.yahoo.com/healthcare/articles/moderna-stock-closed-9-6-172821292.html"
-        },
-        {
-          "kind": "news",
-          "description": "Former FDA Commissioner Scott Gottlieb Says Merck and Moderna’s Cancer Vaccine Could Be Approved in 2027",
-          "timestamp": "2026-12-18T16:47:01+00:00",
-          "url": "https://finance.yahoo.com/healthcare/articles/former-fda-commissioner-scott-gottlieb-164701321.html"
-        }
-      ],
-      "fundamental_score": 36.54,
-      "revenue_growth_pct": 29.23,
-      "revenue_ttm": 2863000000,
-      "net_margin_pct": -75.55,
-      "eps_growth_pct": null,
-      "debt_to_equity": null,
-      "return_on_equity_pct": -31.64,
-      "fiscal_period_end": "2026-09-30",
-      "profitable": false,
-      "fundamentals_coverage": 0.75
-    }
-  ],
+  "status": "empty",
+  "candidates": [],
   "errors": [],
   "warnings": [
     "Yahoo Finance publishes no bid/ask quote; the tight-spread gate was NOT evaluated and remains unproven for every symbol listed.",
     "Yahoo Finance data is unofficial, may be delayed or adjusted without notice, and is rate-limited. Verify every price, level, and catalyst in a broker feed before trading.",
     "Yahoo request failed for 5 symbols: DFS, MRO, PLYA, SQ, X",
     "Yahoo returned complete price history for 235 of 245 requested symbols.",
+    "Stale Yahoo timestamps (>30 minutes) for 126 symbols; verify market session/holiday status before acting.",
     "SEC filings yielded no usable fundamentals for 6 symbols: SPOT, IHG, DLO, NU, STNE, PAGS",
     "Hard gates left unevaluated because the provider publishes no data for them: tight_spread. Those requirements are unproven for every symbol listed below.",
+    "Only 0 symbols passed every hard gate; watchlist was not padded.",
     "The high-volatility list (25 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist."
   ],
   "provider": "yahoo",
   "symbols_scanned": 245,
-  "symbols_qualified": 1,
+  "symbols_qualified": 0,
   "rejection_counts": {
     "atr": 30,
-    "average_volume": 19,
-    "beta": 18,
-    "catalyst": 7,
-    "clean_trend": 190,
-    "clear_levels": 4,
+    "average_volume": 18,
+    "beta": 15,
+    "catalyst": 23,
+    "clean_trend": 192,
+    "clear_levels": 3,
     "debt_to_equity": 20,
-    "momentum": 200,
+    "momentum": 193,
     "price": 4,
     "revenue_growth": 99,
-    "rvol": 170,
-    "volume_confirmation": 93
+    "rvol": 178,
+    "volume_confirmation": 76
   },
   "disclaimer": "Research only — not investment advice. Verify all prices, catalysts, liquidity, and risk parameters with a live broker feed before trading."
 }
