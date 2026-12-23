@@ -2,7 +2,7 @@
 
 > **Research only — not investment advice. Verify all prices, catalysts, liquidity, and risk parameters with a live broker feed before trading.**
 
-Generated: `2026-12-22T20:15:55.261671+00:00`  
+Generated: `2026-12-23T19:48:52.310435+00:00`  
 Freshness: Data timestamp not supplied — verify freshness  
 Schedule timezone: `America/Los_Angeles`  
 Watchlist: **0 / 200 max**
@@ -36,7 +36,7 @@ No stocks met every filter. No trade is a valid outcome.
 - Yahoo Finance data is unofficial, may be delayed or adjusted without notice, and is rate-limited. Verify every price, level, and catalyst in a broker feed before trading.
 - Yahoo request failed for 5 symbols: DFS, MRO, PLYA, SQ, X
 - Yahoo returned complete price history for 235 of 245 requested symbols.
-- SEC filings yielded no usable fundamentals for 6 symbols: SPOT, IHG, DLO, NU, STNE, PAGS
+- SEC filings yielded no usable fundamentals for 67 symbols: SPOT, CF, BA, CAT, DE, GE, HON, LMT, RTX, NOC…
 - Hard gates left unevaluated because the provider publishes no data for them: tight_spread. Those requirements are unproven for every symbol listed below.
 - Only 0 symbols passed every hard gate; watchlist was not padded.
-- The high-volatility list (16 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist.
+- The high-volatility list (12 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist.
