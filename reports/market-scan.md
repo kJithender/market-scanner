@@ -2,10 +2,10 @@
 
 > **Research only — not investment advice. Verify all prices, catalysts, liquidity, and risk parameters with a live broker feed before trading.**
 
-Generated: `2026-12-23T19:48:52.310435+00:00`  
-Freshness: Data timestamp not supplied — verify freshness  
+Generated: `2026-12-25T19:36:31.722810+00:00`  
+Freshness: Market data as of 2026-12-24T16:59:01-05:00  
 Schedule timezone: `America/Los_Angeles`  
-Watchlist: **0 / 200 max**
+Watchlist: **1 / 200 max**
 
 ## Applied filters
 
@@ -14,7 +14,7 @@ Watchlist: **0 / 200 max**
 - **Spread:** ≤0.3% of quote midpoint — NOT VERIFIED: provider published no data
 - **Atr:** 2–8% (14 sessions)
 - **Beta:** >0 vs SPY (60 sessions)
-- **Rvol:** >1.5, same premarket time-window
+- **Rvol:** >1.5, same premarket time-window — NOT VERIFIED: provider published no data
 - **Technical Structure:** clean MA trend + clear 20-session levels
 - **Catalyst:** news, upcoming earnings, or ≥2% gap (required)
 - **Watchlist Size:** up to 200; never padded
@@ -28,7 +28,18 @@ Watchlist: **0 / 200 max**
 
 ## Ranked watchlist
 
-No stocks met every filter. No trade is a valid outcome.
+| # | Symbol | Price | Volume | RVOL | ATR | Beta | Spread | Gap | Trend | Levels | Catalysts |
+|---:|:---|---:|---:|---:|---:|---:|---:|---:|:---|:---|:---|
+| 1 | **CSCO** | $133.49 | 31,201,480 | — | 3.76% | 1.48 | — | 0.20% | uptrend | support: 91.03; resistance: 132.4 | Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia; Cisco (CSCO) Commits CAD 9 Million To Agentic AI Research Consortium; If You Invested $1000 in Cisco Systems 10 Years Ago, This Is How Much You'd Have Now |
+
+## Pre-trade checklist
+
+### 1. CSCO
+
+- **Thesis:** Clean uptrend; watch hold above $91.03 with RVOL unverified and +0.20% gap.
+- **Stop:** 128.47
+- **Target:** 143.54
+- **Risk:** $5.02/share; 19 shares at $100 max planned risk
 
 ## Warnings
 
@@ -36,7 +47,7 @@ No stocks met every filter. No trade is a valid outcome.
 - Yahoo Finance data is unofficial, may be delayed or adjusted without notice, and is rate-limited. Verify every price, level, and catalyst in a broker feed before trading.
 - Yahoo request failed for 5 symbols: DFS, MRO, PLYA, SQ, X
 - Yahoo returned complete price history for 235 of 245 requested symbols.
-- SEC filings yielded no usable fundamentals for 67 symbols: SPOT, CF, BA, CAT, DE, GE, HON, LMT, RTX, NOC…
-- Hard gates left unevaluated because the provider publishes no data for them: tight_spread. Those requirements are unproven for every symbol listed below.
-- Only 0 symbols passed every hard gate; watchlist was not padded.
-- The high-volatility list (12 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist.
+- Stale Yahoo timestamps (>30 minutes) for 235 symbols; verify market session/holiday status before acting.
+- SEC filings yielded no usable fundamentals for 6 symbols: SPOT, IHG, DLO, NU, STNE, PAGS
+- Hard gates left unevaluated because the provider publishes no data for them: rvol, tight_spread. Those requirements are unproven for every symbol listed below.
+- The high-volatility list (25 names) is screened on liquidity and ATR ≥5% only. Those names have NOT passed the hard gates, carry no thesis, stop, or target, and are not a watchlist.
